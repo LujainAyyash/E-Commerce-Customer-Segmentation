@@ -1,5 +1,5 @@
 # E-Commerce-Customer-Segmentation
-
+Project Status: In-Progress
 # Project Problem
 Most businesses struggle with identifying their customers' preferences and satisfaction factors. They might put effort into selling a product and displaying it on their platform, yet their customers might not be interested by it. In the long-term, this may lead businesses into great financial losses and getting churned by their customers.
 
